@@ -33,7 +33,6 @@ namespace Stride.Shaders.Parser.Mixins
         /// <summary>
         /// The ShaderClassSource to load
         /// </summary>
-        public ShaderSource ShaderSource { get; set; }
 
         /// <summary>
         /// The name of the mixin (property)

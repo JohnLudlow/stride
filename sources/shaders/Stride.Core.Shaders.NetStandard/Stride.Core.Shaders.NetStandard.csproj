@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LanguageVersion>8.0</LanguageVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\core\Stride.Core.CompilerServices\Stride.Core.CompilerServices.csproj" />
+    <ProjectReference Include="..\..\core\Stride.Core.NetStandard\Stride.Core.NetStandard.csproj" />
+    <ProjectReference Include="..\Irony\Irony.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Runtime"/>
+    <PackageReference Include="System.Threading.Channels"/>
+    <PackageReference Include="Microsoft.Bcl.Memory"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="CppNet">
+      <HintPath>..\..\..\deps\CppNet\netstandard1.3\CppNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

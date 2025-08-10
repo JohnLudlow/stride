@@ -10,6 +10,7 @@
     <UseVSHostingProcess>false</UseVSHostingProcess>
     <StrideBuildTags>*</StrideBuildTags>
     <AssemblyName>Stride.Irony</AssemblyName>
+    <TargetFrameworks>netstandard2.0</TargetFrameworks>
   </PropertyGroup>
   
   <ItemGroup>
